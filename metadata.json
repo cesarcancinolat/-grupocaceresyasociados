@@ -1,0 +1,8 @@
+{
+  "name": "GESTA & VIMAX - Auditores Consultores",
+  "description": "Sitio web oficial de GESTA & VIMAX Auditores Consultores. Tu contabilidad y asesoría legal, tributaria y laboral en manos de expertos en Chile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
