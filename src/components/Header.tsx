@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Headphones, Mail, Menu, X, ArrowUpRight } from 'lucide-react';
+import { BrandLogo } from './BrandLogo';
 
 interface HeaderProps {
   activeTab: string;
@@ -17,6 +18,7 @@ export const Header: React.FC<HeaderProps> = ({
   onOpenAbout,
 }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [logoReplayKey, setLogoReplayKey] = useState(0);
 
   const handleNavClick = (tab: string) => {
     setActiveTab(tab);
@@ -41,54 +43,27 @@ export const Header: React.FC<HeaderProps> = ({
       {/* Top Branding Bar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-3">
         <div className="flex items-center justify-between gap-4">
-          {/* Left Brand: GESTA */}
-          <div className="flex-1 flex justify-start">
+          {/* Unified Brand Logo: VIMAX & GESTA */}
+          <div className="flex justify-start py-1 min-w-0 flex-1">
             <a
               href="#home"
               onClick={(e) => {
                 e.preventDefault();
+                setLogoReplayKey((prev) => prev + 1);
                 handleNavClick('home');
               }}
-              className="inline-block transition-transform hover:opacity-90"
-              title="GESTA Auditores Consultores"
+              className="inline-block max-w-full focus:outline-none"
+              title="VIMAX & GESTA Auditores Consultores - Grupo Cáceres y Asociados"
             >
-              <img
-                src="https://www.gestaempresa.cl/v3/wp-content/uploads/2026/11/LOGO-GESTA.jpg"
-                onError={(e) => {
-                  (e.currentTarget as HTMLImageElement).src = '/assets/site/logo_gesta.jpg';
-                }}
-                alt="GESTA Auditores Consultores"
-                className="h-9 sm:h-11 md:h-13 w-auto object-contain"
-                loading="eager"
-              />
-            </a>
-          </div>
-
-          {/* Center Brand: VIMAX */}
-          <div className="flex-[1.4] flex justify-center py-1">
-            <a
-              href="#home"
-              onClick={(e) => {
-                e.preventDefault();
-                handleNavClick('home');
-              }}
-              className="inline-block transition-transform hover:scale-[1.02]"
-              title="VIMAX Auditores Consultores - Grupo Cáceres y Asociados"
-            >
-              <img
-                src="https://www.gestaempresa.cl/v3/wp-content/uploads/2026/11/logo-vmax.png"
-                onError={(e) => {
-                  (e.currentTarget as HTMLImageElement).src = '/assets/site/logo_vimax.png';
-                }}
-                alt="VIMAX Auditores Consultores"
-                className="h-20 sm:h-24 md:h-28 lg:h-32 w-auto object-contain max-w-[280px] sm:max-w-[340px]"
-                loading="eager"
+              <BrandLogo
+                key={logoReplayKey}
+                className="w-[265px] sm:w-[320px] md:w-[375px] lg:w-[440px] max-w-full h-auto block"
               />
             </a>
           </div>
 
           {/* Right Section: Customer Support & Socials */}
-          <div className="flex-1 hidden md:flex flex-col items-end justify-center gap-1.5">
+          <div className="hidden md:flex flex-col items-end justify-center gap-1.5">
             <div className="flex items-center gap-2 text-slate-600">
               <Headphones className="w-4 h-4 text-[#0f4388]" />
               <div className="text-right">
@@ -108,10 +83,10 @@ export const Header: React.FC<HeaderProps> = ({
             <div className="flex items-center gap-2 mt-0.5">
               {/* Instagram */}
               <a
-                href="https://www.instagram.com/grupocaceresyasociados.cl/"
+                href="https://www.instagram.com/gestaempresacl/"
                 target="_blank"
                 rel="noreferrer"
-                title="Instagram Grupo Cáceres y Asociados"
+                title="Instagram GESTA Empresa"
                 className="w-5 h-5 rounded-full border border-slate-400 flex items-center justify-center text-slate-600 hover:text-pink-600 hover:border-pink-500 transition-colors"
               >
                 <svg className="w-3 h-3 fill-current" viewBox="0 0 24 24">
@@ -145,7 +120,7 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
 
           {/* Mobile hamburger button */}
-          <div className="flex md:hidden items-center">
+          <div className="flex md:hidden items-center shrink-0">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="p-2 text-slate-700 hover:text-slate-900 focus:outline-none"

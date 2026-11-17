@@ -110,7 +110,7 @@ export const Footer: React.FC<FooterProps> = ({
               </div>
               <div className="flex items-start gap-2">
                 <MapPin className="w-3.5 h-3.5 text-slate-400 shrink-0 mt-0.5" />
-                <span>Santiago, Región Metropolitana, Chile</span>
+                <span>Valparaíso, Chile</span>
               </div>
             </div>
           </div>

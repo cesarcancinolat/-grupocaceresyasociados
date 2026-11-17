@@ -34,6 +34,48 @@ export const HERO_SLIDES: HeroSlide[] = [
     image: 'https://www.gestaempresa.cl/v3/wp-content/uploads/2026/11/contabilidad-gestion.webp',
     localFallback: '/assets/site/slider_bg3.webp',
   },
+  {
+    id: 4,
+    titleLight: 'Gesta Empresa',
+    titleBold: 'Grupo Cáceres Auditores Consultores',
+    description:
+      'Gesta Empresa es parte de Grupo Cáceres Auditores Consultores, integrando experiencia en contabilidad, tributación ante el SII y gestión laboral para respaldar cada etapa de tu negocio.',
+    ctaText: 'Conocer más',
+    ctaAction: 'about',
+    image: 'https://www.gestaempresa.cl/v2/wp-content/uploads/2026/10/bg2.jpg',
+    localFallback: '/assets/site/slider_bg1.jpg',
+    brandLogo: '/assets/aistudio/logo-gesta-1_63e624af.svg',
+    brandAlt: 'Gesta Empresa - Grupo Cáceres Auditores Consultores',
+    brandTag: 'Parte de Grupo Cáceres Auditores Consultores',
+  },
+  {
+    id: 5,
+    titleLight: 'Empresa Vimax',
+    titleBold: 'Grupo Cáceres Auditores Consultores',
+    description:
+      'Empresa Vimax es parte de Grupo Cáceres Auditores Consultores, aportando auditoría especializada, planificación financiera y estrategias corporativas orientadas al crecimiento sostenible.',
+    ctaText: 'Conocer más',
+    ctaAction: 'about',
+    image: 'https://www.gestaempresa.cl/v3/wp-content/uploads/2026/11/Como-la-contabilidad-ayuda-a-tomar-decisiones-estrategicas.webp',
+    localFallback: '/assets/site/slider_bg2.webp',
+    brandLogo: '/assets/aistudio/logo-vimax-1_1c05a87d.svg',
+    brandAlt: 'Empresa Vimax - Grupo Cáceres Auditores Consultores',
+    brandTag: 'Parte de Grupo Cáceres Auditores Consultores',
+  },
+  {
+    id: 6,
+    titleLight: 'Grupo Cáceres',
+    titleBold: 'Unión de Gesta Empresa y Vimax',
+    description:
+      'Ahora integramos las capacidades de Gesta Empresa y Empresa Vimax en una sola firma multidisciplinaria bajo Grupo Cáceres Auditores Consultores, entregando respaldo contable, tributario y legal de excelencia.',
+    ctaText: 'Sobre Nosotros',
+    ctaAction: 'about',
+    image: 'https://www.gestaempresa.cl/v3/wp-content/uploads/2026/11/contabilidad-gestion.webp',
+    localFallback: '/assets/site/slider_bg3.webp',
+    brandLogo: '/assets/aistudio/logo-vimax_3e4112db.svg',
+    brandAlt: 'Grupo Cáceres - Unión de Gesta Empresa y Vimax',
+    brandTag: 'Alianza Estratégica · Gesta Empresa & Vimax',
+  },
 ];
 
 export const SERVICES_DATA: ServiceItem[] = [

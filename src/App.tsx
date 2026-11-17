@@ -128,6 +128,7 @@ export default function App() {
             setQuoteServiceTitle('');
             setIsContactOpen(true);
           }}
+          onOpenAbout={() => setIsAboutOpen(true)}
         />
 
         {/* 2. Services Section */}

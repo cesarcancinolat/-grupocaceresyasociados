@@ -30,4 +30,7 @@ export interface HeroSlide {
   ctaAction: 'services' | 'contact' | 'about';
   image: string;
   localFallback?: string;
+  brandLogo?: string;
+  brandAlt?: string;
+  brandTag?: string;
 }
