@@ -72,7 +72,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ctaAction: 'about',
     image: 'https://www.gestaempresa.cl/v3/wp-content/uploads/2026/11/contabilidad-gestion.webp',
     localFallback: '/assets/site/slider_bg3.webp',
-    brandLogo: '/assets/aistudio/logo-vimax_3e4112db.svg',
+    brandLogo: '/assets/aistudio/logo_d6e04721.svg',
     brandAlt: 'Grupo Cáceres - Unión de Gesta Empresa y Vimax',
     brandTag: 'Alianza Estratégica · Gesta Empresa & Vimax',
   },

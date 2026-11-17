@@ -57,7 +57,7 @@ export const Header: React.FC<HeaderProps> = ({
             >
               <BrandLogo
                 key={logoReplayKey}
-                className="w-[265px] sm:w-[320px] md:w-[375px] lg:w-[440px] max-w-full h-auto block"
+                className="w-[240px] sm:w-[285px] md:w-[335px] lg:w-[395px] max-w-full h-auto block"
               />
             </a>
           </div>
